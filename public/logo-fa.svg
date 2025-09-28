@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" width="120" height="40">
+  <!-- Background -->
+  <rect width="120" height="40" fill="#1e40af" rx="4"/>
+  
+  <!-- FA Letters -->
+  <g transform="translate(8, 8)">
+    <!-- F Letter -->
+    <rect x="0" y="0" width="3" height="24" fill="#fbbf24"/>
+    <rect x="0" y="0" width="12" height="3" fill="#fbbf24"/>
+    <rect x="0" y="10" width="10" height="3" fill="#fbbf24"/>
+    
+    <!-- A Letter -->
+    <path d="M16 24 L20 8 L24 24 M18 18 L22 18" stroke="#16a34a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="40" y="16" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">FACULDADE</text>
+  <text x="40" y="26" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">ANASPS</text>
+  <text x="40" y="36" font-family="Arial, sans-serif" font-size="6" fill="#fbbf24">CERTIFICADORA RPPS</text>
+</svg>

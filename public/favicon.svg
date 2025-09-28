@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#1e40af" rx="6"/>
+  
+  <!-- FA Letters -->
+  <g transform="translate(4, 6)">
+    <!-- F Letter -->
+    <rect x="0" y="0" width="2" height="20" fill="#fbbf24"/>
+    <rect x="0" y="0" width="8" height="2" fill="#fbbf24"/>
+    <rect x="0" y="8" width="6" height="2" fill="#fbbf24"/>
+    
+    <!-- A Letter -->
+    <path d="M12 20 L16 4 L20 20 M14 14 L18 14" stroke="#16a34a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
